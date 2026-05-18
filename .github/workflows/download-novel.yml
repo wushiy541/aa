@@ -4,10 +4,10 @@ on:
   workflow_dispatch:  # 允许手动触发工作流
     inputs:
       novel_id:
-        description: '小说ID (从番茄小说URL中获取)'
+        description: 'Wt7-zqCQASo/'
         required: true
       threads:
-        description: '下载线程数 (1-10)'
+        description: '2'
         required: true
         default: '5'
 
